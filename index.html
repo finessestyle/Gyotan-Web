@@ -11,39 +11,70 @@
     content="Gyotanは琵琶湖のバス釣り釣果を共有できるアプリです。釣果投稿や釣り場情報をチェックできます。"
   >
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
   <header>
-    <div class="container">
-      <h1>Gyotan</h1>
-      <p>琵琶湖バス釣り釣果共有アプリ</p>
+    <div class="container header-inner">
+      <div class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28">
+            <path d="M4 16c4-6 10-9 16-9 4 0 7 2 8 4-1 2-4 4-8 4-6 0-12-3-16-9" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M4 16c4 6 10 9 16 9 4 0 7-2 8-4-1-2-4-4-8-4-6 0-12 3-16 9" fill="none" stroke="currentColor" stroke-width="2" opacity="0.35"/>
+          </svg>
+        </span>
+        <div>
+          <h1>Gyotan</h1>
+          <p>琵琶湖バス釣り釣果共有アプリ</p>
+        </div>
+      </div>
     </div>
   </header>
 
   <main>
 
     <section class="hero">
-      <div class="container">
+      <div class="sonar" aria-hidden="true">
+        <svg viewBox="0 0 900 700" preserveAspectRatio="xMidYMid slice">
+          <g fill="none" stroke="#C89B3C" stroke-width="1">
+            <ellipse class="ring r1" cx="640" cy="360" rx="60" ry="42"/>
+            <ellipse class="ring r2" cx="640" cy="360" rx="140" ry="98"/>
+            <ellipse class="ring r3" cx="640" cy="360" rx="230" ry="162"/>
+            <ellipse class="ring r4" cx="640" cy="360" rx="330" ry="232"/>
+          </g>
+          <path class="contour" d="M0 520 C 120 470, 200 560, 340 500 S 560 420, 700 480 S 860 520, 900 480" fill="none" stroke="#C89B3C" stroke-width="1" opacity="0.25"/>
+          <path class="contour" d="M0 590 C 140 540, 240 610, 380 560 S 600 500, 740 550 S 880 590, 900 555" fill="none" stroke="#C89B3C" stroke-width="1" opacity="0.18"/>
+        </svg>
+      </div>
+
+      <div class="container hero-inner">
+
+        <p class="eyebrow">BIWAKO BASS FISHING LOG</p>
 
         <h2>
-          琵琶湖のバス釣りを<br>
-          もっと楽しく。
+          今日の一投を、<br>
+          琵琶湖の記録にする。
         </h2>
 
-        <p>
-          釣果を投稿して、<br>
-          みんなの釣果や釣り場情報をチェック。
+        <p class="lede">
+          釣った瞬間を写真とともに投稿。<br>
+          みんなの釣果と釣り場の今を、いつでも見られる。
         </p>
 
         <div class="buttons">
           <a href="https://apps.apple.com/app/gyotan/id6745893318" class="store-button">
+            <span class="store-kicker">Download on the</span>
             App Store
           </a>
 
           <a href="https://play.google.com/store/apps/details?id=jp.gyotan.Gyotan" class="store-button">
+            <span class="store-kicker">Get it on</span>
             Google Play
           </a>
         </div>
@@ -56,13 +87,18 @@
 
       <div class="container">
 
+        <p class="eyebrow eyebrow-dark">WHAT YOU CAN DO</p>
         <h2>Gyotanでできること</h2>
 
         <div class="feature-list">
 
           <div class="feature">
-            <h3>🐟 みんなの釣果</h3>
-            <img src="images/3.png" alt="GyotanTOP画面">
+            <span class="tag-hole" aria-hidden="true"></span>
+            <div class="feature-icon">🐟</div>
+            <h3>みんなの釣果</h3>
+            <div class="feature-photo">
+              <img src="images/3.png" alt="GyotanTOP画面">
+            </div>
             <p>
               最新の釣果やサイズランキングを
               確認することができます。
@@ -70,8 +106,12 @@
           </div>
 
           <div class="feature">
-            <h3>🎣 釣果を投稿</h3>
-            <img src="images/1.png" alt="Gyotan釣果投稿画面">
+            <span class="tag-hole" aria-hidden="true"></span>
+            <div class="feature-icon">🎣</div>
+            <h3>釣果を投稿</h3>
+            <div class="feature-photo">
+              <img src="images/1.png" alt="Gyotan釣果投稿画面">
+            </div>
             <p>
               琵琶湖で釣ったバスの釣果を
               写真付きで投稿できます。
@@ -79,8 +119,12 @@
           </div>
 
           <div class="feature">
-            <h3>👀 釣果確認</h3>
-            <img src="images/4.png" alt="GyotanTOP画面">
+            <span class="tag-hole" aria-hidden="true"></span>
+            <div class="feature-icon">👀</div>
+            <h3>釣果確認</h3>
+            <div class="feature-photo">
+              <img src="images/4.png" alt="GyotanTOP画面">
+            </div>
             <p>
               詳しい釣果情報を見たり、
               いいねやコメントで交流できます。
@@ -88,8 +132,12 @@
           </div>
 
           <div class="feature">
-            <h3>🗺️ 釣り場情報</h3>
-            <img src="images/2.png" alt="Gyotan釣り場MAP画面">
+            <span class="tag-hole" aria-hidden="true"></span>
+            <div class="feature-icon">🗺️</div>
+            <h3>釣り場情報</h3>
+            <div class="feature-photo">
+              <img src="images/2.png" alt="Gyotan釣り場MAP画面">
+            </div>
             <p>
               MAPから釣り場情報を確認できます。
               最新の釣果も確認できます。
@@ -105,9 +153,20 @@
 
     <section class="download">
 
+      <div class="sonar sonar-download" aria-hidden="true">
+        <svg viewBox="0 0 900 400" preserveAspectRatio="xMidYMid slice">
+          <g fill="none" stroke="#F4F7F1" stroke-width="1" opacity="0.5">
+            <ellipse cx="180" cy="200" rx="50" ry="36"/>
+            <ellipse cx="180" cy="200" rx="110" ry="80"/>
+            <ellipse cx="180" cy="200" rx="180" ry="130"/>
+          </g>
+        </svg>
+      </div>
+
       <div class="container">
 
-        <h2>Gyotanアプリをダウンロードしよう</h2>
+        <p class="eyebrow">START LOGGING</p>
+        <h2>次の一匹を、Gyotanで記録しよう</h2>
 
         <p>
           琵琶湖でバス釣り釣果を共有するならGyotan
@@ -115,11 +174,13 @@
 
         <div class="buttons">
 
-          <a href="https://apps.apple.com/jp/app/gyotan/id6745893318" class="store-button">
+          <a href="https://apps.apple.com/jp/app/gyotan/id6745893318" class="store-button store-button-dark">
+            <span class="store-kicker">Download on the</span>
             App Store
           </a>
 
-          <a href="https://play.google.com/store/apps/details?id=jp.gyotan.Gyotan" class="store-button">
+          <a href="https://play.google.com/store/apps/details?id=jp.gyotan.Gyotan" class="store-button store-button-dark">
+            <span class="store-kicker">Get it on</span>
             Google Play
           </a>
 
@@ -133,7 +194,9 @@
 
 
   <footer>
-    <p>© Gyotan</p>
+    <div class="container">
+      <p>© Gyotan</p>
+    </div>
   </footer>
 
 </body>
