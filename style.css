@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+
+  color: #222;
+  background: #fff;
+}
+
+.container {
+  width: min(100% - 40px, 1000px);
+  margin: 0 auto;
+}
+
+header {
+  padding: 24px 0;
+  border-bottom: 1px solid #eee;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+header p {
+  margin: 4px 0 0;
+  color: #666;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 0;
+  background: #f5f8fa;
+}
+
+.hero h2 {
+  font-size: 48px;
+  line-height: 1.4;
+  margin: 0 0 24px;
+}
+
+.hero p {
+  font-size: 20px;
+  line-height: 1.8;
+  color: #555;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+.store-button {
+  display: inline-block;
+  padding: 15px 30px;
+  background: #467FD3;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.features {
+  padding: 80px 0;
+}
+
+.features h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 50px;
+}
+
+.feature-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.feature {
+  padding: 30px;
+  border: 1px solid #eee;
+  border-radius: 16px;
+}
+
+.feature h3 {
+  margin-top: 0;
+}
+
+.feature img {
+  width: 100%;
+  max-width: 200px;
+  height: 400px;
+  object-fit: contain;
+  display: block;
+  margin: 20px auto;
+}
+
+.feature p {
+  color: #666;
+  line-height: 1.8;
+}
+
+.download {
+  text-align: center;
+  padding: 80px 0;
+  background: #f5f8fa;
+}
+
+.download h2 {
+  font-size: 32px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #777;
+}
+
+@media (max-width: 700px) {
+
+  .hero {
+    padding: 70px 0;
+  }
+
+  .hero h2 {
+    font-size: 34px;
+  }
+
+  .feature-list {
+    grid-template-columns: 1fr;
+  }
+
+}
