@@ -65,11 +65,6 @@ header {
   color: var(--lake-deep);
 }
 
-.logo-mark {
-  display: inline-flex;
-  color: var(--reed-gold);
-}
-
 header h1 {
   margin: 0;
   font-family: var(--font-display);
@@ -109,7 +104,7 @@ header p {
   position: relative;
   overflow: hidden;
   padding: 130px 0 110px;
-  background: var(--lake-deep);
+  background: linear-gradient(135deg, var(--lake-deep), var(--lake-mid));
   color: var(--foam);
   text-align: center;
 }
@@ -261,22 +256,6 @@ header p {
   transform: rotate(0deg) translateY(-4px);
   box-shadow: 0 16px 30px rgba(20, 51, 92, 0.12);
   border-color: var(--reed-gold);
-}
-
-.tag-hole {
-  position: absolute;
-  top: 16px;
-  left: 16px;
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  border: 2px solid var(--sand-line);
-  background: var(--foam);
-}
-
-.feature-icon {
-  font-size: 22px;
-  margin-left: 26px;
 }
 
 .feature h3 {
